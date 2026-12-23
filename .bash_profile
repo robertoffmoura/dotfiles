@@ -14,6 +14,7 @@ alias g++='g++ -std=c++17'
 alias gcc='gcc-9'
 alias ai='aw'
 alias gemini='gemini --sandbox'
+alias nano="nano -L"
 
 [ -f ~/.cargo/env ] && . ~/.cargo/env
 
